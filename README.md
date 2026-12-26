@@ -2,7 +2,7 @@
 
 # TrustLens
 
-**Is this website *authorised* to ask for your password, your money, or your details?**
+**Is this website *authorised* to ask for your password, your money, or your details ?**
 Action-integrity verification, TLS trust analysis and on-chain threat reporting. The risk engine decides; the model only explains.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
