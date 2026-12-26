@@ -158,7 +158,7 @@ node apps/demo-sites/server.mjs                         # local demo sites :8081
 
 Shortcut: `pwsh scripts/dev-up.ps1 -Migrate -Seed -WithChain` (Windows) or `bash scripts/dev-up.sh --migrate --seed --with-chain`.
 
-### Load the extension
+### Load the extension:
 
 1. `pnpm --filter @trustlens/extension build` (or unzip [`releases/trustlens-extension-local.zip`](releases/); it targets `localhost:8000` and `localhost:5173`).
 2. Chrome → `chrome://extensions` → Developer mode → **Load unpacked** → `apps/extension/dist`.
